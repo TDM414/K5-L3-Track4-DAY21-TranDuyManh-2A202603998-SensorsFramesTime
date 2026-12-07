@@ -1,0 +1,11 @@
+{
+  "mshv": "2A202603998",
+  "method": "wall_svd_yaw_rate_xcorr",
+  "tau_xcorr_ms": 84.0,
+  "tau_rmse_ms": 84.0,
+  "max_corr": 0.9934260888050217,
+  "min_rmse_rad_s": 0.06914720312643427,
+  "tau_cp5_ms": 84.25,
+  "diff_vs_cp5_ms": -0.25,
+  "n_samples": 207
+}
